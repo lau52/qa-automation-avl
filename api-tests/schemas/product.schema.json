@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Product",
+  "type": "object",
+  "required": ["id", "title", "description", "category", "price", "rating", "stock", "tags", "dimensions", "reviews", "meta", "images", "thumbnail"],
+  "properties": {
+    "id": { "type": "integer" },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "category": { "type": "string" },
+    "price": { "type": "number" },
+    "discountPercentage": { "type": "number" },
+    "rating": { "type": "number" },
+    "stock": { "type": "integer" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "brand": { "type": "string" },
+    "sku": { "type": "string" },
+    "weight": { "type": "number" },
+    "dimensions": {
+      "type": "object",
+      "required": ["width", "height", "depth"],
+      "properties": {
+        "width": { "type": "number" },
+        "height": { "type": "number" },
+        "depth": { "type": "number" }
+      }
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rating", "comment", "reviewerName"],
+        "properties": {
+          "rating": { "type": "number" },
+          "comment": { "type": "string" },
+          "date": { "type": "string" },
+          "reviewerName": { "type": "string" },
+          "reviewerEmail": { "type": "string" }
+        }
+      }
+    },
+    "meta": { "type": "object" },
+    "images": { "type": "array", "items": { "type": "string" } },
+    "thumbnail": { "type": "string" }
+  }
+}
