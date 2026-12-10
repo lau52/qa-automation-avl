@@ -1,0 +1,15 @@
+{
+  "_nota": "DISEÑADO, NO EJECUTADO. Hipótesis por verificar en la app nativa: bob@example.com / 10203040 (credenciales de la versión React Native).",
+  "validUser": {
+    "username": "Laura.buitrago@gmail.com",
+    "password": "Laura"
+  },
+  "invalidUser": {
+    "username": "usuario.inexistente@example.com",
+    "password": "clave-incorrecta"
+  },
+  "messages": {
+    "invalidCredentials": "PENDIENTE_CONFIRMAR_EN_APP",
+    "emptyFields": "PENDIENTE_CONFIRMAR_EN_APP"
+  }
+}
