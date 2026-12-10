@@ -1,0 +1,25 @@
+{
+  "name": "qa-automation-avl",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+    "test:api": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lau52/qa-automation-avl.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lau52/qa-automation-avl/issues"
+  },
+  "homepage": "https://github.com/lau52/qa-automation-avl#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "dotenv": "^18.0.10"
+  }
+}
