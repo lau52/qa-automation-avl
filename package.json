@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:api": "playwright test"
+    "test:api": "playwright test",
+    "report": "playwright show-report"
   },
   "repository": {
     "type": "git",
